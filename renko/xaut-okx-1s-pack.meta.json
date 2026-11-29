@@ -1,8 +1,8 @@
 {
   "api": "https://www.okx.com/api/v5/market/history-candles",
-  "builtAtUtc": "2026-11-28T13:19:39.590731+00:00",
-  "fromMs": 1794866546000,
-  "fromUtc": "2026-11-16T22:02:26+00:00",
+  "builtAtUtc": "2026-11-29T13:38:05.262161+00:00",
+  "fromMs": 1794954053000,
+  "fromUtc": "2026-11-17T22:20:53+00:00",
   "instrument": "XAUT-USDT",
   "interval": "1s",
   "intervalMs": 1000,
@@ -16,8 +16,8 @@
   "provider": "OKX Spot",
   "rows": 1005000,
   "schema": "renko-xaut-okx-1s-pack-v2",
-  "sha256UncompressedCsv": "1408116e5d14d9713da2d1abe3c9c51fc085c94ced5f70a6b96e137fca2c86a5",
-  "toMs": 1795871545000,
-  "toUtc": "2026-11-28T13:12:25+00:00",
+  "sha256UncompressedCsv": "896ff09a358a81e1d6ac35d83af1368d50c1f883130c9ab2e31aa2f4a4aba424",
+  "toMs": 1795959052000,
+  "toUtc": "2026-11-29T13:30:52+00:00",
   "zeroVolumeBars": "provider-native OKX 1s candles; no synthetic gap fill"
 }
