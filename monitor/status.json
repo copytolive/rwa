@@ -17,23 +17,23 @@
     },
     "binance_vision": {
       "active": true,
-      "latency_ms": 1211,
-      "markets": 3771,
+      "latency_ms": 2143,
+      "markets": 3773,
       "ok": true
     },
     "coinbase": {
-      "latency_ms": 45,
+      "latency_ms": 33,
       "ok": true
     },
     "hyperliquid": {
-      "latency_ms": 219,
+      "latency_ms": 195,
       "markets": 1436,
       "ok": true
     },
     "kraken": {
-      "latency_ms": 46,
+      "latency_ms": 33,
       "ok": true
     }
   },
-  "updated_at": 1797019996201
+  "updated_at": 1797302083423
 }
