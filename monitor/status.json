@@ -7,33 +7,33 @@
   "providers": {
     "binance_api1": {
       "active": false,
-      "error": "HTTP Error 451: ",
-      "ok": false
+      "latency_ms": 1777,
+      "ok": true
     },
     "binance_global": {
       "active": false,
-      "error": "HTTP Error 451: ",
-      "ok": false
+      "latency_ms": 953,
+      "ok": true
     },
     "binance_vision": {
       "active": true,
-      "latency_ms": 1738,
+      "latency_ms": 1947,
       "markets": 3779,
       "ok": true
     },
     "coinbase": {
-      "latency_ms": 48,
+      "latency_ms": 28,
       "ok": true
     },
     "hyperliquid": {
-      "latency_ms": 480,
+      "latency_ms": 319,
       "markets": 1676,
       "ok": true
     },
     "kraken": {
-      "latency_ms": 74,
+      "latency_ms": 62,
       "ok": true
     }
   },
-  "updated_at": 1798594706766
+  "updated_at": 1798648484097
 }
